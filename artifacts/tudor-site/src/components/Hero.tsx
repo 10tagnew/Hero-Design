@@ -14,11 +14,13 @@ export function Hero() {
         loop
         muted
         playsInline
+        preload="auto"
         poster="/images/hero-bg-video-poster.jpg"
+        aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover"
-        style={{ objectPosition: "center center" }}
+        style={{ objectPosition: "center 30%" }}
       >
-        <source src="/images/hero-bg-video.mp4" type="video/mp4" />
+        <source src="/images/tcs-hero-bg.mp4" type="video/mp4" />
       </video>
       {/* Darkening overlay. Light at the top (the header is transparent now),
           fading to black at the bottom to match the Features section below so
