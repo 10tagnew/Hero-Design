@@ -89,7 +89,7 @@ export function Hero() {
               href="#recruiting-websites"
               className="flex items-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 font-bold text-white text-sm rounded-full border-2 border-white transition-all hover:bg-white hover:text-gray-900"
             >
-              Harbor Ridge »
+              Recruiting Sites »
             </a>
           </div>
         </div>
