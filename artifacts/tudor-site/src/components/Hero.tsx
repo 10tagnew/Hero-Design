@@ -15,12 +15,12 @@ export function Hero() {
         muted
         playsInline
         preload="auto"
-        poster="/images/hero-bg-video-poster.jpg"
+        poster="/images/harbor-ridge-hero-poster.jpg"
         aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover"
         style={{ objectPosition: "center 30%" }}
       >
-        <source src="/images/tcs-hero-bg.mp4" type="video/mp4" />
+        <source src="/images/harbor-ridge-hero.mp4" type="video/mp4" />
       </video>
       {/* Darkening overlay. Light at the top (the header is transparent now),
           fading to black at the bottom to match the Features section below so
@@ -89,7 +89,7 @@ export function Hero() {
               href="#recruiting-websites"
               className="flex items-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 font-bold text-white text-sm rounded-full border-2 border-white transition-all hover:bg-white hover:text-gray-900"
             >
-              Recruiting Websites »
+              Harbor Ridge »
             </a>
           </div>
         </div>

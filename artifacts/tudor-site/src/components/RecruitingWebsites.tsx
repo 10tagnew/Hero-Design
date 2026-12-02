@@ -2,17 +2,25 @@ export function RecruitingWebsites() {
   return (
     <section
       id="recruiting-websites"
-      className="scroll-mt-6 pt-12 sm:pt-16 pb-4 sm:pb-6"
-      style={{ backgroundColor: "#000", fontFamily: "'Inter', 'Arial', sans-serif" }}
+      className="scroll-mt-6 pt-16 sm:pt-24 pb-16 sm:pb-20"
+      style={{
+        backgroundColor: "#f4f6f8",
+        borderTop: "4px solid #e07b2a",
+        fontFamily: "'Inter', 'Arial', sans-serif",
+      }}
     >
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
         {/* Copy */}
         <div className="max-w-[560px]">
           <p
-            className="text-xs sm:text-sm font-bold uppercase mb-4"
-            style={{ color: "#e07b2a", letterSpacing: "0.2em" }}
+            className="inline-flex items-center rounded-full px-4 py-2 text-xs sm:text-sm font-bold uppercase mb-5"
+            style={{
+              color: "#fff",
+              backgroundColor: "#e07b2a",
+              letterSpacing: "0.16em",
+            }}
           >
-            Recruiting Websites
+            Harbor Ridge
           </p>
           <h2
             className="uppercase mb-5 sm:mb-6"
@@ -20,7 +28,7 @@ export function RecruitingWebsites() {
               fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
               fontSize: "clamp(44px, 7vw, 96px)",
               lineHeight: 0.9,
-              color: "#fff",
+              color: "#0a101e",
               fontWeight: 400,
               letterSpacing: "0.01em",
             }}
@@ -29,7 +37,7 @@ export function RecruitingWebsites() {
           </h2>
           <p
             className="text-sm sm:text-lg mb-8 sm:mb-10"
-            style={{ color: "#d3dae8", maxWidth: 500, lineHeight: 1.65 }}
+            style={{ color: "#465166", maxWidth: 500, lineHeight: 1.65 }}
           >
             Recruits judge your program by your website long before they ever set foot on campus.
             We build recruiting sites that look like a top program and are easy for your staff to keep updated.
@@ -55,14 +63,14 @@ export function RecruitingWebsites() {
         <div
           className="rounded-2xl overflow-hidden"
           style={{
-            backgroundColor: "#141414",
-            border: "1px solid rgba(255,255,255,0.08)",
-            boxShadow: "0 30px 70px rgba(0,0,0,0.5)",
+            backgroundColor: "#fff",
+            border: "1px solid #dce1e8",
+            boxShadow: "0 28px 72px rgba(10,16,30,0.2), 0 0 0 8px rgba(255,255,255,0.8)",
           }}
         >
           <div
             className="flex items-center gap-3 px-4 py-3"
-            style={{ backgroundColor: "#12182a", borderBottom: "1px solid rgba(255,255,255,0.06)" }}
+            style={{ backgroundColor: "#fff", borderBottom: "1px solid #e5e7eb" }}
             aria-hidden="true"
           >
             <div className="flex gap-1.5">
@@ -78,7 +86,7 @@ export function RecruitingWebsites() {
             muted
             playsInline
             preload="metadata"
-            aria-label="Preview of a recruiting website built by Tudor Collegiate Strategies"
+            aria-label="Harbor Ridge Volleyball recruiting website preview"
             className="block w-full aspect-video object-cover object-top"
           >
             <source src="/images/hero-demo.mp4" type="video/mp4" />
