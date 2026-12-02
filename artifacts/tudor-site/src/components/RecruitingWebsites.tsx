@@ -80,17 +80,11 @@ export function RecruitingWebsites() {
             </div>
             <div className="flex-1 h-6 rounded-full" style={{ backgroundColor: "rgba(255,255,255,0.06)" }} />
           </div>
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="metadata"
-            aria-label="Harbor Ridge Volleyball recruiting website preview"
+          <img
+            src="/images/harbor-ridge-project-screenshot.png"
+            alt="Screenshot of the Harbor Ridge Volleyball recruiting website"
             className="block w-full aspect-video object-cover object-top"
-          >
-            <source src="/images/hero-demo.mp4" type="video/mp4" />
-          </video>
+          />
         </div>
       </div>
     </section>
