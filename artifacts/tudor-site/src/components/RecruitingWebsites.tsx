@@ -20,7 +20,7 @@ export function RecruitingWebsites() {
               letterSpacing: "0.16em",
             }}
           >
-            Harbor Ridge
+            Get noticed.
           </p>
           <h2
             className="uppercase mb-5 sm:mb-6"
@@ -43,7 +43,9 @@ export function RecruitingWebsites() {
             We build recruiting sites that look like a top program and are easy for your staff to keep updated.
           </p>
           <a
-            href="#"
+            href="https://harbor-ridge-volleyball.replit.app"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-3 pl-6 pr-2 py-2 font-bold text-white text-sm rounded-full transition-opacity hover:opacity-90"
             style={{ backgroundColor: "#e07b2a" }}
           >
