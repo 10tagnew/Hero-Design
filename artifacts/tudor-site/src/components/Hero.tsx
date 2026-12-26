@@ -1,27 +1,85 @@
+import { useEffect, useState } from "react";
 import { Nav } from "@/components/Nav";
 
 const TEXT_SHADOW = "0 2px 24px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.6)";
 
+// iPad Mini portrait is 744px, so this query keeps every iPad on the widescreen cut.
+const DESKTOP_HERO_QUERY = "(min-width: 744px)";
+
+type HeroVideoVariant = "desktop" | "mobile";
+
+const HERO_VIDEOS: Record<
+  HeroVideoVariant,
+  { src: string; poster: string; objectPosition: string }
+> = {
+  desktop: {
+    src: "/images/tcs-hero-desktop.mp4",
+    poster: "/images/tcs-hero-desktop-poster.jpg",
+    // Portrait iPads crop the 16:9 sides heavily. Keep the crop centered so
+    // speakers who sit left or right of frame still keep their faces visible.
+    objectPosition: "center 30%",
+  },
+  mobile: {
+    src: "/images/tcs-hero-mobile.mp4",
+    poster: "/images/tcs-hero-mobile-poster.jpg",
+    // 9:16 already frames the speaker; bias up so the face stays clear of
+    // the headline block on shorter phones.
+    objectPosition: "center 22%",
+  },
+};
+
+function getHeroVideoVariant(): HeroVideoVariant | null {
+  if (typeof window === "undefined") return null;
+  return window.matchMedia(DESKTOP_HERO_QUERY).matches ? "desktop" : "mobile";
+}
+
+function useHeroVideoVariant(): HeroVideoVariant | null {
+  const [variant, setVariant] = useState<HeroVideoVariant | null>(
+    getHeroVideoVariant,
+  );
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia(DESKTOP_HERO_QUERY);
+    const syncVariant = () => {
+      setVariant(mediaQuery.matches ? "desktop" : "mobile");
+    };
+
+    syncVariant();
+    mediaQuery.addEventListener("change", syncVariant);
+    return () => mediaQuery.removeEventListener("change", syncVariant);
+  }, []);
+
+  return variant;
+}
+
 export function Hero() {
+  const variant = useHeroVideoVariant();
+  const video = variant ? HERO_VIDEOS[variant] : null;
+
   return (
     <section
       className="relative w-full flex flex-col min-h-[100svh] lg:min-h-[clamp(560px,56.25vw,100svh)]"
       style={{ fontFamily: "'Inter', 'Arial', sans-serif" }}
     >
-      {/* Video background */}
-      <video
-        autoPlay
-        loop
-        muted
-        playsInline
-        preload="auto"
-        poster="/images/harbor-ridge-hero-poster.jpg"
-        aria-hidden="true"
-        className="absolute inset-0 w-full h-full object-cover"
-        style={{ objectPosition: "center 30%" }}
-      >
-        <source src="/images/harbor-ridge-hero.mp4" type="video/mp4" />
-      </video>
+      {/* Video background. Only the active variant is mounted so phones never
+          download the desktop file and desktop/iPads never download the mobile
+          file. Safari/iOS does not reliably honor <source media>. */}
+      {video && variant ? (
+        <video
+          key={variant}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          poster={video.poster}
+          aria-hidden="true"
+          className="absolute inset-0 w-full h-full object-cover"
+          style={{ objectPosition: video.objectPosition }}
+        >
+          <source src={video.src} type="video/mp4" />
+        </video>
+      ) : null}
       {/* Darkening overlay. Light at the top (the header is transparent now),
           fading to black at the bottom to match the Features section below so
           the two sections blend with no visible seam. */}
