@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "wouter";
 import { Nav } from "@/components/Nav";
 
 const TEXT_SHADOW = "0 2px 24px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.6)";
@@ -121,34 +122,34 @@ export function Hero() {
               textShadow: TEXT_SHADOW,
             }}
           >
-            <span className="block text-white">OUT</span>
-            <span className="block text-white">RECRUIT</span>
-            <span className="block" style={{ color: "#e07b2a" }}>EVERYBODY</span>
+            <span className="block text-white">WHERE COLLEGE</span>
+            <span className="block text-white">COACHES COME TO</span>
+            <span className="block" style={{ color: "#e07b2a" }}>DOMINATE</span>
           </h1>
 
           {/* Subtext */}
           <p
             className="leading-relaxed mb-8 sm:mb-10 text-sm sm:text-base"
-            style={{ color: "#d3dae8", maxWidth: 460, lineHeight: 1.65, textShadow: TEXT_SHADOW }}
+            style={{ color: "#d3dae8", maxWidth: 520, lineHeight: 1.65, textShadow: TEXT_SHADOW }}
           >
-            Coaches work with us for one reason: land their dream recruiting classes year after year. It's possible through our coaching, our recruit messaging, and our recruiting websites.
+            Where college coaches come to dominate their recruiting competition. Since 2005, we’ve been helping hundreds of smart college coaches become better recruiters.
           </p>
 
           {/* CTA buttons */}
           <div className="flex items-center gap-3 sm:gap-4 flex-wrap">
-            <a
-              href="#"
+            <Link
+              href="/total-recruiting-solution"
               className="flex items-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 font-bold text-white text-sm rounded-full transition-opacity hover:opacity-90"
               style={{ backgroundColor: "#e07b2a" }}
             >
-              Why This Works »
-            </a>
-            <a
-              href="#recruiting-websites"
+              Total Recruiting Solution »
+            </Link>
+            <Link
+              href="/contact"
               className="flex items-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 font-bold text-white text-sm rounded-full border-2 border-white transition-all hover:bg-white hover:text-gray-900"
             >
-              Recruiting Sites »
-            </a>
+              Contact Us »
+            </Link>
           </div>
         </div>
       </div>

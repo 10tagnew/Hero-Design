@@ -1,260 +1,98 @@
-import { Nav } from "@/components/Nav";
+import { Link } from "wouter";
 import { Footer } from "@/components/Footer";
-import { SubstackForm } from "@/components/SubstackForm";
+import { OrangeButton, PageHero, Prose, Section } from "@/components/PageHero";
+import { usePageTitle } from "@/hooks/usePageTitle";
 
-// Admissions-specific nav (the default NAV_LINKS are all athletics/recruiting).
-const ADMISSIONS_NAV_LINKS = [
-  { label: "Admissions Solution", href: "#overview" },
-  { label: "How It Works", href: "#included" },
-  { label: "Articles", href: "/articles" },
+export const ADMISSIONS_NAV = [
+  { label: "Who We Are", href: "/admissions/who-we-are" },
+  { label: "Workshops", href: "/admissions/workshops" },
+  { label: "Enrollment Communications", href: "/admissions/enrollment-communications" },
+  { label: "Communication Audits", href: "/admissions/communication-audits" },
+  { label: "Campus Visit Audits", href: "/admissions/campus-visit-audits" },
+  { label: "Contact", href: "/contact" },
   { label: "Coaches", href: "/coaches" },
 ];
 
-const COACHES_SWITCH = { label: "Coaches", href: "/coaches" };
-
-// PLACEHOLDER: all copy below is draft — needs Tyler's sign-off before this page
-// goes live to real admissions prospects.
-
-const HERO_IMAGE = "/images/admissions-hero.jpg";
-
-// PLACEHOLDER: card copy (and stand-in images) — replace with approved copy.
-const INCLUDES = [
+const SERVICES = [
   {
-    label: "Weekly Strategy Calls",
-    headline: "A live call every week.",
-    body: "A live call every week, focused on your funnel.",
-    image: "/images/hero-bg-5.avif",
-    imagePosition: "center 30%",
+    title: "Admissions Training Workshops",
+    href: "/admissions/workshops",
+    body: "Since 2014 we’ve delivered almost 300 workshops. Instead of sending a few people to a conference, bring us to campus so that everyone can benefit.",
   },
   {
-    label: "Prospective Student Messaging",
-    headline: "Scripts for every stage.",
-    body: "Scripts for every stage, from first inquiry through deposit.",
-    image: "/images/hero-bg-3.avif",
-    imagePosition: "center 30%",
+    title: "Enrollment Communications",
+    href: "/admissions/enrollment-communications",
+    body: "Yearlong, research-based monthly email campaigns that target high school seniors at all stages, plus their parents, along with inquiry, yield, melt, parent, underclassmen, and event communications.",
   },
   {
-    label: "Admissions Websites",
-    headline: "A site built to convert.",
-    body: "A site built to turn a campus visit into an application.",
-    image: "/images/hero-bg-6.avif",
-    imagePosition: "center 30%",
+    title: "Communication Audits",
+    href: "/admissions/communication-audits",
+    body: "A detailed review of your enrollment communication plan, with feedback on language, tone, structure, content, format, and process.",
   },
-];
-
-// PLACEHOLDER: stat numbers — replace once Tyler has real figures.
-const STATS = [
-  { value: "[X]+", label: "Admissions Offices Using The System" },
-  { value: "[X]+", label: "Prospective Students Messaged Every Month" },
-  { value: "[X]%", label: "Renewal Rate Year Over Year" },
+  {
+    title: "Campus Visit Audits",
+    href: "/admissions/campus-visit-audits",
+    body: "Help improving the in-person visit experience for prospective students and their families, including customer service and engagement.",
+  },
 ];
 
 export default function Admissions() {
+  usePageTitle("Admissions at Tudor Collegiate Strategies");
+
   return (
     <div style={{ fontFamily: "'Inter', 'Arial', sans-serif" }}>
-      {/* Page header */}
-      <section
-        className="relative w-full flex flex-col"
-        style={{
-          minHeight: "70svh",
-          backgroundImage: `url('${HERO_IMAGE}')`,
-          backgroundSize: "cover",
-          backgroundPosition: "center 30%",
-        }}
-      >
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.45) 30%, rgba(0,0,0,0.8) 75%, #000 100%)",
-          }}
-        />
-        <Nav links={ADMISSIONS_NAV_LINKS} audienceSwitch={COACHES_SWITCH} />
-        <div className="relative z-10 flex-1 flex flex-col justify-end px-5 sm:px-8 md:px-10 pt-28 md:pt-40 pb-14 sm:pb-20">
-          <div className="max-w-[820px]">
-            {/* PLACEHOLDER: eyebrow, H1, and subhead */}
-            <p
-              className="text-xs sm:text-sm font-bold uppercase tracking-widest mb-4"
-              style={{ color: "#e07b2a", letterSpacing: "0.2em" }}
-            >
-              The Solution
-            </p>
-            <h1
-              className="uppercase mb-5 sm:mb-6"
-              style={{
-                fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                fontSize: "clamp(44px, 9vw, 110px)",
-                lineHeight: 0.9,
-                color: "#fff",
-                fontWeight: 400,
-                letterSpacing: "0.01em",
-              }}
-            >
-              Enrollment Marketing,<br /><span style={{ color: "#e07b2a" }}>Built Like Recruiting.</span>
-            </h1>
-            <p
-              className="text-sm sm:text-lg"
-              style={{ color: "#d3dae8", maxWidth: 620, lineHeight: 1.6 }}
-            >
-              The same weekly-coaching, direct-messaging, and website system that works
-              for athletic recruiting — rebuilt for admissions and enrollment teams.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Admissions at Tudor Collegiate Strategies"
+        title="Where Higher Education"
+        accent="Comes For Advanced Training"
+        body="Since 2014, we’ve been helping colleges and universities communicate more effectively with students and families."
+        image="/images/admissions-hero.jpg"
+        links={ADMISSIONS_NAV}
+        audienceSwitch={{ label: "Coaches", href: "/coaches" }}
+      />
 
-      {/* Overview */}
-      <section id="overview" className="w-full" style={{ backgroundColor: "#000" }}>
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8 md:px-10 py-16 sm:py-24">
-          {/* PLACEHOLDER: overview copy — replace with approved copy */}
-          <p className="text-base sm:text-xl" style={{ color: "#d3dae8", lineHeight: 1.75 }}>
-            Most admissions offices are stretched thin — a CRM nobody fully uses,
-            outreach that goes out in batches instead of a real cadence, a website that
-            describes the campus but doesn't make the case. TCS runs admissions outreach
-            the way we've run athletic recruiting for years: a coach on your team's weekly
-            call, messaging that's ready to send to every stage of the funnel, and a site
-            built to convert a visit into an application.
+      <Section>
+        <Prose>
+          <p>
+            A recognized industry leader, we’ve helped thousands of college and university admissions and enrollment marketing professionals become better recruiters, communicators, writers, and managers through comprehensive training workshops and 1-on-1 mentoring.
           </p>
-        </div>
-      </section>
+          <p>
+            We’ve also helped numerous colleges and universities achieve and exceed their enrollment, marketing, and other departmental goals by creating personalized and engaging communication plans and campaigns that are more relational and less transactional.
+          </p>
+          <p>We’re all about people – students, parents, families, and yes, you.</p>
+          <p>
+            All of our strategies come from a research-based approach that consistently utilizes feedback and data from your target audience.
+          </p>
+          <p>We understand that effective communication requires listening, understanding, and empathy.</p>
+          <p>
+            Combine those things with authenticity, personalization, and relevance, and now you have a formula that can generate action and results!
+          </p>
+          <p>Together, that’s what we’ll do.</p>
+        </Prose>
+      </Section>
 
-      {/* What's included */}
-      <section id="included" className="w-full" style={{ backgroundColor: "#000" }}>
-        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 pb-16 sm:pb-24">
-          <h2
-            className="uppercase mb-10 lg:mb-14"
-            style={{
-              fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-              fontSize: "clamp(40px, 7vw, 90px)",
-              lineHeight: 0.9,
-              color: "#fff",
-              fontWeight: 400,
-            }}
-          >
-            What's Included.
-          </h2>
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-            {INCLUDES.map((item) => (
-              <div
-                key={item.label}
-                className="relative overflow-hidden rounded-2xl flex flex-col"
-                style={{ backgroundColor: "#141414", border: "1px solid rgba(255,255,255,0.06)" }}
-              >
-                <div className="relative w-full" style={{ aspectRatio: "16 / 10" }}>
-                  <img
-                    src={item.image}
-                    alt=""
-                    aria-hidden="true"
-                    className="absolute inset-0 w-full h-full object-cover"
-                    style={{ objectPosition: item.imagePosition }}
-                  />
-                </div>
-                <div className="p-6 sm:p-7">
-                  <p
-                    className="mb-3"
-                    style={{
-                      fontSize: 10,
-                      fontWeight: 700,
-                      letterSpacing: "0.14em",
-                      textTransform: "uppercase",
-                      color: "#e07b2a",
-                    }}
-                  >
-                    {item.label}
-                  </p>
-                  <p
-                    className="mb-3"
-                    style={{
-                      fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                      fontSize: 24,
-                      lineHeight: 1.1,
-                      color: "#fff",
-                      fontWeight: 400,
-                      textTransform: "uppercase",
-                    }}
-                  >
-                    {item.headline}
-                  </p>
-                  <p className="text-sm" style={{ color: "#9aa6bf", lineHeight: 1.6 }}>
-                    {item.body}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="w-full" style={{ backgroundColor: "#0a101e" }}>
-        <div
-          className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 pb-16 sm:pb-24 grid grid-cols-1 sm:grid-cols-3 gap-8"
-          style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: 48 }}
-        >
-          {STATS.map((stat) => (
-            <div key={stat.label}>
-              <p
-                style={{
-                  fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                  fontSize: "clamp(40px, 5vw, 64px)",
-                  color: "#e07b2a",
-                  lineHeight: 1,
-                  marginBottom: 8,
-                }}
-              >
-                {stat.value}
-              </p>
-              <p className="text-sm" style={{ color: "#9aa6bf" }}>{stat.label}</p>
-            </div>
+      <Section tone="navy">
+        <h2 className="uppercase mb-8" style={{ fontFamily: "'Bebas Neue', 'Arial Black', sans-serif", fontSize: "clamp(32px, 5vw, 52px)", color: "#fff", fontWeight: 400 }}>
+          Services
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {SERVICES.map((service) => (
+            <Link
+              key={service.href}
+              href={service.href}
+              className="rounded-2xl p-6"
+              style={{ backgroundColor: "#141414", border: "1px solid rgba(255,255,255,0.06)" }}
+            >
+              <p className="text-xl font-semibold mb-3" style={{ color: "#fff" }}>{service.title}</p>
+              <p className="text-sm" style={{ color: "#9aa6bf", lineHeight: 1.6 }}>{service.body}</p>
+            </Link>
           ))}
         </div>
-      </section>
-
-      {/* CTA */}
-      <section
-        className="w-full"
-        style={{ background: "linear-gradient(135deg, #1a2744 0%, #101a30 55%, #0a101e 100%)" }}
-      >
-        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 py-16 sm:py-24 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-          <div className="max-w-[520px]">
-            {/* PLACEHOLDER: CTA copy */}
-            <h2
-              className="mb-4"
-              style={{
-                fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                fontSize: "clamp(32px, 5vw, 50px)",
-                lineHeight: 1,
-                color: "#fff",
-                fontWeight: 400,
-              }}
-            >
-              Ready to run admissions<br />as <span style={{ color: "#e07b2a" }}>one system?</span>
-            </h2>
-            <p className="text-sm sm:text-base" style={{ color: "#b0bdd4", lineHeight: 1.6 }}>
-              Or start free with the newsletter — twice-a-month tactics, no commitment.
-            </p>
-          </div>
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 shrink-0">
-            <a
-              href="#"
-              className="flex items-center gap-2 px-7 py-4 font-bold text-white text-sm rounded-full transition-opacity hover:opacity-90 whitespace-nowrap"
-              style={{ backgroundColor: "#e07b2a" }}
-            >
-              Get Started »
-            </a>
-            <SubstackForm
-              formClassName="flex flex-col sm:flex-row gap-2"
-              placeholder="Your email address"
-              inputClassName="flex-1 min-w-0 px-4 py-3.5 rounded-full text-sm outline-none"
-              inputStyle={{ backgroundColor: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.2)", color: "#fff" }}
-              buttonClassName="px-5 py-3.5 rounded-full font-bold text-white text-sm transition-colors hover:bg-white/10 whitespace-nowrap"
-              buttonStyle={{ border: "2px solid #fff", backgroundColor: "transparent" }}
-              buttonLabel="Subscribe »"
-            />
-          </div>
+        <div className="mt-10 flex flex-wrap gap-3">
+          <OrangeButton href="/admissions/who-we-are">Who We Are »</OrangeButton>
+          <OrangeButton href="/contact">Contact Us »</OrangeButton>
         </div>
-      </section>
+      </Section>
 
       <Footer />
     </div>

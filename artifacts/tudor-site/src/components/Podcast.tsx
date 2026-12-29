@@ -10,7 +10,7 @@ export function Podcast() {
             className="text-xs font-bold uppercase tracking-widest mb-4"
             style={{ color: "#e07b2a", letterSpacing: "0.2em" }}
           >
-            The Podcast
+            College Recruiting Weekly Podcast
           </p>
           <h2
             className="uppercase mb-5"
@@ -22,10 +22,10 @@ export function Podcast() {
               fontWeight: 400,
             }}
           >
-            Recruiting talk,<br />straight from the source.
+            Dan Tudor<br />Tudor Collegiate Strategies
           </h2>
-          <p className="text-sm sm:text-base mb-8" style={{ color: "#9aa6bf", lineHeight: 1.65, maxWidth: 440 }}>
-            New episodes on what's actually working in college recruiting right now — conversations with coaches, parents, and recruits about what gets a program noticed.
+          <p className="text-sm sm:text-base mb-8" style={{ color: "#9aa6bf", lineHeight: 1.65, maxWidth: 480 }}>
+            We teach college coaches how to communicate and tell their program's story to prospect student-athletes more effectively, and discuss the trending topics around one of the most important behind-the-scenes aspects of college athletics: Recruiting.
           </p>
           <a
             href="https://open.spotify.com/show/1Yhu3Q9YaybVkAXeXI7AOE"
@@ -38,10 +38,9 @@ export function Podcast() {
           </a>
         </div>
 
-        {/* Live Spotify embed — always reflects the latest episode */}
         <div className="rounded-2xl overflow-hidden" style={{ boxShadow: "0 24px 64px rgba(0,0,0,0.5)" }}>
           <iframe
-            title="Tudor Collegiate Strategies Podcast — Spotify player"
+            title="College Recruiting Weekly Podcast — Spotify player"
             src="https://open.spotify.com/embed/show/1Yhu3Q9YaybVkAXeXI7AOE?utm_source=generator&theme=0"
             width="100%"
             height="352"

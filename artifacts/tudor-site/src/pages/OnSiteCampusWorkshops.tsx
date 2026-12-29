@@ -1,241 +1,109 @@
-import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
-import { SubstackForm } from "@/components/SubstackForm";
+import { OrangeButton, PageHero, Prose, Section } from "@/components/PageHero";
+import { CONTACT, LINKS } from "@/content/links";
+import { usePageTitle } from "@/hooks/usePageTitle";
 
-const TOPICS = [
-  {
-    label: "Team Culture",
-    headline: "Buy-in that outlasts you.",
-    body: "A working session with your full staff on building a culture recruits can feel the moment they walk on campus.",
-    image: "/images/coaches.png",
-    imagePosition: "center 15%",
-  },
-  {
-    label: "Recruiting Communication",
-    headline: "What to say, and when.",
-    body: "Hands-on practice with the calls, texts, and in-person conversations that actually move a recruit toward a decision.",
-    image: "/images/hero-bg-1.avif",
-    imagePosition: "center 30%",
-  },
-  {
-    label: "Building Your Board",
-    headline: "A recruiting board that works.",
-    body: "Leave with a real board — built live, on your whiteboard, with your actual recruits — not a template you'll never open again.",
-    image: "/images/hero-bg-4.avif",
-    imagePosition: "center 30%",
-  },
+const OUTCOMES = [
+  "We teach your coaches how to effectively communicate with this generation of teenagers (and their parents), leading to more prospects responding to their recruiting messages.",
+  "Your coaches will learn how to use social media the right way, avoiding the mistakes coaches commonly make that turn a recruit off and make it more difficult to connect with them. And, we’ll teach them how to incorporate it into an overall recruiting plan.",
+  "How to lead a prospect through the decision making process, enabling your coaches to take control of each recruiting situation and allowing them to more accurately assess exactly where an athlete is in his or her decision making process.",
+  "Most importantly: We teach your coaches how to “ask for the sale” and become more confident college recruiters.",
 ];
 
-const FACTS = [
-  { value: "Half or Full Day", label: "Format That Fits Your Schedule" },
-  { value: "On Your Campus", label: "We Come To You" },
-  { value: "Whole Staff", label: "Everyone In The Room, Together" },
+const WHY = [
+  "We teach coaches real world sales and communication strategies that they need to do their job as recruiters effectively.",
+  "They leave our session with more confidence and better tools to use immediately with their recruits.",
+  "You learn what other athletic departments at your level are doing to attract high level recruits to their campuses.",
+  "Your coaching staff will understand that better recruiting results are a fundamental part of their job as a college coach, and they’ll learn advanced strategies in how to achieve those goals set by your athletic department.",
 ];
 
 export default function OnSiteCampusWorkshops() {
+  usePageTitle("On-Campus Workshops | Tudor Collegiate Strategies");
+
   return (
     <div style={{ fontFamily: "'Inter', 'Arial', sans-serif" }}>
-      {/* Page header */}
-      <section
-        className="relative w-full flex flex-col"
-        style={{
-          minHeight: "70svh",
-          backgroundImage: "url('/images/hero-bg-3.avif')",
-          backgroundSize: "cover",
-          backgroundPosition: "center 30%",
-        }}
-      >
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.45) 30%, rgba(0,0,0,0.8) 75%, #000 100%)",
-          }}
-        />
-        <Nav />
-        <div className="relative z-10 flex-1 flex flex-col justify-end px-5 sm:px-8 md:px-10 pt-28 md:pt-40 pb-14 sm:pb-20">
-          <div className="max-w-[820px]">
-            <p
-              className="text-xs sm:text-sm font-bold uppercase tracking-widest mb-4"
-              style={{ color: "#e07b2a", letterSpacing: "0.2em" }}
-            >
-              Workshops
-            </p>
-            <h1
-              className="uppercase mb-5 sm:mb-6"
-              style={{
-                fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                fontSize: "clamp(40px, 8vw, 100px)",
-                lineHeight: 0.9,
-                color: "#fff",
-                fontWeight: 400,
-                letterSpacing: "0.01em",
-              }}
-            >
-              On-Site Campus<br /><span style={{ color: "#e07b2a" }}>Workshops.</span>
-            </h1>
-            <p
-              className="text-sm sm:text-lg"
-              style={{ color: "#d3dae8", maxWidth: 620, lineHeight: 1.6 }}
-            >
-              We come to your campus and work with your whole staff, face to face — on
-              the culture, the conversations, and the board that actually wins recruits.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Workshops"
+        title="On-Campus"
+        accent="Workshops."
+        body="We’ve personally trained hundreds of college coaches to be smarter, more effective high level athletic recruiters since we began our popular live training workshops on campuses for close to 15 years."
+        image="/images/hero-bg-3.avif"
+      />
 
-      {/* Overview */}
-      <section className="w-full" style={{ backgroundColor: "#000" }}>
-        <div className="max-w-[900px] mx-auto px-5 sm:px-8 md:px-10 py-16 sm:py-24">
-          <p className="text-base sm:text-xl" style={{ color: "#d3dae8", lineHeight: 1.75 }}>
-            A staff meeting won't fix your recruiting. A day spent working through it
-            together might. Our on-site workshops put your entire staff in one room for
-            a focused session on what's actually slowing your program down — and we
-            leave you with a plan, not just notes.
+      <Section>
+        <video className="w-full rounded-2xl mb-10" controls preload="metadata">
+          <source src={LINKS.workshopVideo} type="video/mp4" />
+        </video>
+        <Prose>
+          <p>Now it’s your athletic department’s turn.</p>
+          <p>
+            Our proven recruiting training workshops give your coaching staff proven sales, marketing and communication techniques based on our our latest national research with high school prospects and current college student-athletes, as well as customized findings that we uncover during our detail-driven visit to your campus.
           </p>
-          <p className="text-base sm:text-xl mt-6" style={{ color: "#d3dae8", lineHeight: 1.75 }}>
-            Every workshop is built around your program, your roster, and your
-            recruiting board — not a generic deck.
+          <p>
+            Whether you’ve had us on campus before, or are scheduling your first training, we give your coaches the updated tools and training they need to dominate their competition. Our team of experts, lead by nationally recognized recruiting expert Dan Tudor, focus on giving your coaches information that they can’t get anywhere else. It’s the most effective professional development training that an athletic administration can provide for their department’s coaches.
           </p>
-        </div>
-      </section>
-
-      {/* What we cover */}
-      <section className="w-full" style={{ backgroundColor: "#000" }}>
-        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 pb-16 sm:pb-24">
-          <h2
-            className="uppercase mb-10 lg:mb-14"
-            style={{
-              fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-              fontSize: "clamp(40px, 7vw, 90px)",
-              lineHeight: 0.9,
-              color: "#fff",
-              fontWeight: 400,
-            }}
-          >
-            What We Cover.
-          </h2>
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-            {TOPICS.map((item) => (
-              <div
-                key={item.label}
-                className="relative overflow-hidden rounded-2xl flex flex-col"
-                style={{ backgroundColor: "#141414", border: "1px solid rgba(255,255,255,0.06)" }}
-              >
-                <div className="relative w-full" style={{ aspectRatio: "16 / 10" }}>
-                  <img
-                    src={item.image}
-                    alt=""
-                    aria-hidden="true"
-                    className="absolute inset-0 w-full h-full object-cover"
-                    style={{ objectPosition: item.imagePosition }}
-                  />
-                </div>
-                <div className="p-6 sm:p-7">
-                  <p
-                    className="mb-3"
-                    style={{
-                      fontSize: 10,
-                      fontWeight: 700,
-                      letterSpacing: "0.14em",
-                      textTransform: "uppercase",
-                      color: "#e07b2a",
-                    }}
-                  >
-                    {item.label}
-                  </p>
-                  <p
-                    className="mb-3"
-                    style={{
-                      fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                      fontSize: 24,
-                      lineHeight: 1.1,
-                      color: "#fff",
-                      fontWeight: 400,
-                      textTransform: "uppercase",
-                    }}
-                  >
-                    {item.headline}
-                  </p>
-                  <p className="text-sm" style={{ color: "#9aa6bf", lineHeight: 1.6 }}>
-                    {item.body}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Facts */}
-      <section className="w-full" style={{ backgroundColor: "#0a101e" }}>
-        <div
-          className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 py-16 sm:py-24 grid grid-cols-1 sm:grid-cols-3 gap-8"
-        >
-          {FACTS.map((fact) => (
-            <div key={fact.label}>
-              <p
-                className="mb-2"
-                style={{
-                  fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                  fontSize: "clamp(26px, 3vw, 36px)",
-                  color: "#e07b2a",
-                  lineHeight: 1.05,
-                }}
-              >
-                {fact.value}
-              </p>
-              <p className="text-sm" style={{ color: "#9aa6bf" }}>{fact.label}</p>
-            </div>
+        </Prose>
+        <ul className="mt-8 space-y-4">
+          {OUTCOMES.map((item) => (
+            <li key={item} className="text-base sm:text-lg pl-5" style={{ color: "#d3dae8", lineHeight: 1.7, borderLeft: "3px solid #e07b2a" }}>
+              {item}
+            </li>
           ))}
-        </div>
-      </section>
+        </ul>
+      </Section>
 
-      {/* CTA */}
-      <section
-        className="w-full"
-        style={{ background: "linear-gradient(135deg, #1a2744 0%, #101a30 55%, #0a101e 100%)" }}
-      >
-        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 py-16 sm:py-24 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-          <div className="max-w-[520px]">
-            <h2
-              className="mb-4"
-              style={{
-                fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                fontSize: "clamp(32px, 5vw, 50px)",
-                lineHeight: 1,
-                color: "#fff",
-                fontWeight: 400,
-              }}
-            >
-              Bring the workshop<br />to <span style={{ color: "#e07b2a" }}>your campus.</span>
-            </h2>
-            <p className="text-sm sm:text-base" style={{ color: "#b0bdd4", lineHeight: 1.6 }}>
-              Or start free with the newsletter — twice-a-month tactics, no commitment.
-            </p>
-          </div>
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 shrink-0">
-            <a
-              href="#"
-              className="flex items-center gap-2 px-7 py-4 font-bold text-white text-sm rounded-full transition-opacity hover:opacity-90 whitespace-nowrap"
-              style={{ backgroundColor: "#e07b2a" }}
-            >
-              Book A Workshop »
-            </a>
-            <SubstackForm
-              formClassName="flex flex-col sm:flex-row gap-2"
-              placeholder="Your email address"
-              inputClassName="flex-1 min-w-0 px-4 py-3.5 rounded-full text-sm outline-none"
-              inputStyle={{ backgroundColor: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.2)", color: "#fff" }}
-              buttonClassName="px-5 py-3.5 rounded-full font-bold text-white text-sm transition-colors hover:bg-white/10 whitespace-nowrap"
-              buttonStyle={{ border: "2px solid #fff", backgroundColor: "transparent" }}
-              buttonLabel="Subscribe »"
-            />
-          </div>
-        </div>
-      </section>
+      <Section tone="navy">
+        <h2 className="uppercase mb-4" style={{ fontFamily: "'Bebas Neue', 'Arial Black', sans-serif", fontSize: "clamp(32px, 5vw, 52px)", color: "#fff", fontWeight: 400 }}>
+          The Original Dan Tudor Recruiting Workshop
+        </h2>
+        <Prose>
+          <p>
+            Nationally recognized recruiting expert Dan Tudor leads this popular two or three day workshop that focuses specifically on making your coaches the most effective recruiters they can be. Here’s what we’ll do during our time with your coaching staff:
+          </p>
+        </Prose>
+
+        <h3 className="mt-10 mb-3 text-xl font-semibold" style={{ color: "#fff" }}>Our In-Depth Student-Athlete Recruiting Survey</h3>
+        <Prose>
+          <p>
+            Tudor Collegiate Strategies begins our On-Campus Training Workshop by conducting an in-depth focus group survey of your program’s current student-athletes prior to our arrival on campus. We uncover the reasons they chose your college, what they see as your greatest recruiting challenges, and how your coaches could have done a better job when it came to recruiting them to your campus. We research over 30 different aspects of their recruiting experience and teach your coaching staff how to uniquely position and sell your campus and athletic program to this generation of high school prospects using proven techniques.
+          </p>
+        </Prose>
+
+        <h3 className="mt-10 mb-3 text-xl font-semibold" style={{ color: "#fff" }}>Live Workshop Session</h3>
+        <Prose>
+          <p>
+            We accumulate all of our data and interview research and custom design a five hour interactive workshop for your coaching staff. We’ll give your coaches dozens of proven sales strategies, tips and techniques guaranteed to improve their effectiveness when recruiting their prospects, things like better communication methods, asking the right questions, “connecting” with parents, learning from mistakes we’ve seen happen on other campuses, how to “ask for the sale”, and much, much more. It’s a fast paced, custom designed interactive training session that gives college coaches advanced instruction in becoming highly effective “sales professionals” when they are out representing your program and your university.
+          </p>
+          <p>
+            We also focus on how effective college coaches are establishing deadlines and managing their recruiting timelines, leading to more organized, productive recruiting year after year.
+          </p>
+        </Prose>
+
+        <h3 className="mt-10 mb-3 text-xl font-semibold" style={{ color: "#fff" }}>Optional Third Day of Training – Campus Visit Assessment</h3>
+        <Prose>
+          <p>
+            If your department chooses, we will stay an additional day on campus to talk to your student-athletes and take them through a focus group session where they critique, and suggest needed alterations to, the campus visit that your visiting recruits experience. In taking them through our proprietary training session, we develop a new prototype campus visit experience that they feel would better sell their generation of student-athlete prospects on your campus. Then, we gather your coaches again for an hour of explaining how they need to change their campus visit focus, and how best to take advantage of this new information that we’ve uncovered. It’s a great way to end an effective three day training experience.
+          </p>
+        </Prose>
+      </Section>
+
+      <Section>
+        <h2 className="uppercase mb-6" style={{ fontFamily: "'Bebas Neue', 'Arial Black', sans-serif", fontSize: "clamp(32px, 5vw, 52px)", color: "#fff", fontWeight: 400 }}>
+          Why bring us to work with your athletic department?
+        </h2>
+        <ul className="space-y-4 mb-10">
+          {WHY.map((item) => (
+            <li key={item} className="text-base sm:text-lg" style={{ color: "#d3dae8", lineHeight: 1.7 }}>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <p className="text-base sm:text-lg mb-8" style={{ color: "#d3dae8", lineHeight: 1.7 }}>
+          Contact Dan Tudor directly at{" "}
+          <a href={`mailto:${CONTACT.danEmail}`} style={{ color: "#e07b2a" }}>{CONTACT.danEmail}</a> or by phone at {CONTACT.text} with questions or to schedule your workshop.
+        </p>
+        <OrangeButton href="/contact">Schedule Your Workshop »</OrangeButton>
+      </Section>
 
       <Footer />
     </div>

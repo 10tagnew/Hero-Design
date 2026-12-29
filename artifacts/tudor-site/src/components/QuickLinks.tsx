@@ -1,19 +1,24 @@
+import { Link } from "wouter";
+
 const TILES = [
   {
-    title: "The Newsletter",
-    sub: "Twice-a-month recruiting tactics",
+    title: "The College Recruiter Scorecard",
+    sub: "See how you score as a recruiter",
+    href: "/scorecard",
     image: "/images/hero-bg-1.avif",
     imagePosition: "center 30%",
   },
   {
     title: "Recruiting Websites",
     sub: "See a live example",
+    href: "/recruiting-websites",
     image: "/images/hero-bg-4.avif",
     imagePosition: "center 30%",
   },
   {
-    title: "Membership",
-    sub: "Join the coach community",
+    title: "Shop",
+    sub: "Books for coaches and admissions counselors",
+    href: "/shop",
     image: "/images/hero-bg-2.avif",
     imagePosition: "center 30%",
   },
@@ -32,20 +37,16 @@ export function QuickLinks() {
               >
                 <img
                   src={tile.image}
-                  alt={tile.title}
+                  alt=""
                   className="w-full h-full object-cover"
                   style={{ objectPosition: tile.imagePosition }}
                 />
               </div>
               <p style={{ fontSize: 15, fontWeight: 700, color: "#1a2744" }}>{tile.title}</p>
               <p className="mb-2" style={{ fontSize: 13, color: "#6b7280" }}>{tile.sub}</p>
-              <a
-                href="#"
-                className="text-sm font-semibold"
-                style={{ color: "#e07b2a" }}
-              >
+              <Link href={tile.href} className="text-sm font-semibold" style={{ color: "#e07b2a" }}>
                 Learn More ↗
-              </a>
+              </Link>
             </div>
           ))}
         </div>

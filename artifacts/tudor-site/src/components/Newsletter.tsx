@@ -10,7 +10,7 @@ export function Newsletter() {
       }}
     >
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 py-16 sm:py-24 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-        <div className="max-w-[520px]">
+        <div className="max-w-[560px]">
           <h2
             className="mb-4"
             style={{
@@ -21,10 +21,10 @@ export function Newsletter() {
               fontWeight: 400,
             }}
           >
-            Join 4,000+ Coaches<br />Getting <span style={{ color: "#e07b2a" }}>The Newsletter.</span>
+            Over 99,000 subscribers.<br />Join <span style={{ color: "#e07b2a" }}>Honey Badger Recruiting.</span>
           </h2>
           <p className="text-sm sm:text-base" style={{ color: "#b0bdd4", lineHeight: 1.6 }}>
-            Recruiting tactics, messaging templates, and real examples — twice a month, straight to your inbox. No fluff.
+            Advanced strategies from Dan Tudor and the staff at Tudor Collegiate Strategies, designed to give serious coaches an unfair advantage against their competition.
           </p>
         </div>
 

@@ -4,14 +4,17 @@ import { Link } from "wouter";
 type NavLink = { label: string; href: string };
 
 const NAV_LINKS: NavLink[] = [
-  { label: "Coaching", href: "#" },
   { label: "Recruiting", href: "/total-recruiting-solution" },
   { label: "Workshops", href: "/on-site-campus-workshops" },
-  { label: "The Newsletter", href: "#" },
-  { label: "Articles", href: "/articles" },
-  { label: "Membership", href: "#" },
-  { label: "Tudor University", href: "https://tudoruniversity.thinkific.com/" },
+  { label: "Scorecard", href: "/scorecard" },
+  { label: "Blog", href: "/articles" },
+  { label: "Honey Badger", href: "https://dantudor.substack.com/" },
+  { label: "Podcast", href: "/podcast" },
   { label: "Admissions", href: "/admissions" },
+  { label: "Shop", href: "/shop" },
+  { label: "Tudor University", href: "/tudor-university" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
 // Visible header pill that jumps to the other audience's site. Coaches pages
@@ -20,7 +23,7 @@ const DEFAULT_AUDIENCE_SWITCH: NavLink = { label: "Admissions", href: "/admissio
 
 const MENU_LINK_STYLE = {
   fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-  fontSize: "clamp(36px, 7vw, 64px)",
+  fontSize: "clamp(28px, 4.2vw, 44px)",
   lineHeight: 1.05,
   letterSpacing: "0.02em",
   fontWeight: 400,
@@ -151,7 +154,7 @@ export function Nav({
             </button>
           </div>
 
-          <nav aria-label="Main" className="flex-1 flex flex-col justify-center gap-2 sm:gap-3 px-6 sm:px-10 md:px-16 pb-10">
+          <nav aria-label="Main" className="flex-1 grid grid-cols-1 md:grid-cols-2 md:grid-flow-col md:grid-rows-6 content-center gap-x-12 gap-y-2 sm:gap-y-3 px-6 sm:px-10 md:px-16 pb-10">
             {links.map((item) => {
               const className = "text-white uppercase hover:text-[#e07b2a] transition-colors w-fit";
               if (item.href.startsWith("/")) {
@@ -176,16 +179,18 @@ export function Nav({
               );
             })}
 
-            <div className="flex items-center gap-6 mt-6 sm:mt-8">
-              <a
-                href="#"
+            <div className="flex items-center gap-6 mt-6 sm:mt-8 md:col-span-2">
+              <Link
+                href="/contact"
                 onClick={close}
                 className="text-sm font-semibold text-white hover:text-[#e07b2a] transition-colors"
               >
-                Log In
-              </a>
+                Contact Us
+              </Link>
               <a
-                href="#"
+                href="https://dantudor.substack.com/subscribe"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={close}
                 className="flex items-center gap-1.5 px-6 py-3 rounded-full font-bold text-white text-sm transition-opacity hover:opacity-90"
                 style={{ backgroundColor: "#e07b2a" }}
