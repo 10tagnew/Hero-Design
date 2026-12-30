@@ -80,9 +80,6 @@ export default function Splash() {
           alt="Tudor Collegiate Strategies"
           className="h-10 sm:h-12 w-auto rounded"
         />
-        <p className="text-sm sm:text-base" style={{ color: "#d3dae8", maxWidth: 560, lineHeight: 1.6 }}>
-          Where college coaches come to dominate their recruiting competition.
-        </p>
         <h1
           className="uppercase"
           style={{

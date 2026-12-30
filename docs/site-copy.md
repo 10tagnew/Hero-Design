@@ -15,10 +15,9 @@ Site-wide chrome is listed once at the end.
 
 ## `/` — Audience chooser
 
-Source: redesign splash, with positioning from https://dantudor.com/
+Source: redesign splash. The heading is unchanged from `main`.
 
 - Logo alt: Tudor Collegiate Strategies
-- Positioning line: Where college coaches come to dominate their recruiting competition.
 - Heading: Who are you here for?
 - Panel: Coaches & Recruiting
   - Where college coaches come to dominate their recruiting competition. Since 2005, we’ve been helping hundreds of smart college coaches become better recruiters.
@@ -29,7 +28,7 @@ Source: redesign splash, with positioning from https://dantudor.com/
   - Source: archived https://admissions.dantudor.com/ (Wayback, 10 Feb 2026)
   - Button: Enter »
 
-The chooser heading “Who are you here for?” and the button “Enter »” are **new to the redesign**.
+The chooser heading “Who are you here for?” and the button “Enter »” are **new to the redesign**. The heading matches `main`.
 
 ---
 
@@ -37,13 +36,13 @@ The chooser heading “Who are you here for?” and the button “Enter »” ar
 
 ### Hero
 
-Source: https://dantudor.com/
+Source: redesign hero, unchanged from `main`. **New to the redesign.**
 
-- Headline: WHERE COLLEGE COACHES COME TO DOMINATE
-- Body: Where college coaches come to dominate their recruiting competition. Since 2005, we’ve been helping hundreds of smart college coaches become better recruiters.
+- Headline: OUT RECRUIT EVERYBODY
+- Body: Coaches work with us for one reason: land their dream recruiting classes year after year. It's possible through our coaching, our recruit messaging, and our recruiting websites.
 - Buttons: Total Recruiting Solution » · Contact Us »
 
-The stacked headline treatment is the redesign’s visual style. The words are from the dantudor.com tagline.
+The dantudor.com positioning line, “Where college coaches come to dominate their recruiting competition,” and the “Since 2005” copy appear in the sections below the hero.
 
 ### Since 2005
 

@@ -122,17 +122,17 @@ export function Hero() {
               textShadow: TEXT_SHADOW,
             }}
           >
-            <span className="block text-white">WHERE COLLEGE</span>
-            <span className="block text-white">COACHES COME TO</span>
-            <span className="block" style={{ color: "#e07b2a" }}>DOMINATE</span>
+            <span className="block text-white">OUT</span>
+            <span className="block text-white">RECRUIT</span>
+            <span className="block" style={{ color: "#e07b2a" }}>EVERYBODY</span>
           </h1>
 
           {/* Subtext */}
           <p
             className="leading-relaxed mb-8 sm:mb-10 text-sm sm:text-base"
-            style={{ color: "#d3dae8", maxWidth: 520, lineHeight: 1.65, textShadow: TEXT_SHADOW }}
+            style={{ color: "#d3dae8", maxWidth: 460, lineHeight: 1.65, textShadow: TEXT_SHADOW }}
           >
-            Where college coaches come to dominate their recruiting competition. Since 2005, we’ve been helping hundreds of smart college coaches become better recruiters.
+            Coaches work with us for one reason: land their dream recruiting classes year after year. It's possible through our coaching, our recruit messaging, and our recruiting websites.
           </p>
 
           {/* CTA buttons */}
