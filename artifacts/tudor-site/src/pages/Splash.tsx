@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "wouter";
+import { usePageTitle } from "@/hooks/usePageTitle";
 
 type Audience = "coaches" | "admissions";
 
@@ -16,14 +17,14 @@ const PANELS: {
     audience: "coaches",
     href: "/coaches",
     label: "Coaches & Recruiting",
-    description: "Coaching, recruit messaging, and websites for athletic recruiting.",
+    description: "Where college coaches come to dominate their recruiting competition. Since 2005, we’ve been helping hundreds of smart college coaches become better recruiters.",
     image: "/images/hero-bg-5.avif",
   },
   {
     audience: "admissions",
     href: "/admissions",
     label: "Admissions",
-    description: "Weekly strategy, messaging, and websites for enrollment teams.",
+    description: "Since 2014, we’ve been helping colleges and universities communicate more effectively with students and families.",
     image: "/images/admissions-hero.jpg",
   },
 ];
@@ -46,6 +47,7 @@ function rememberAudience(audience: Audience) {
 }
 
 export default function Splash() {
+  usePageTitle("Tudor Collegiate Strategies");
   const [, navigate] = useLocation();
 
   // The nav logo links here with ?choose=1 so a returning visitor can re-open

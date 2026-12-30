@@ -1,10 +1,32 @@
-import { SubstackForm } from "@/components/SubstackForm";
-
 const ISSUES = [
-  { tag: "AUG", num: "12", title: "The 9PM Text That Gets Answered", meta: "Issue 47 · Messaging" },
-  { tag: "JUL", num: "29", title: "What Top-25 Programs Do Differently", meta: "Issue 46 · Strategy" },
-  { tag: "JUL", num: "15", title: "Turning A Camp Visit Into A Commit", meta: "Issue 45 · Coaching" },
-  { tag: "JUL", num: "01", title: "The Parent Call Framework", meta: "Issue 44 · Messaging" },
+  {
+    tag: "DEC",
+    num: "29",
+    title: "15 Questions You Should Ask Yourself (and Your Staff) Heading Into the New Year",
+    href: "https://dantudor.substack.com/p/15-questions-you-should-ask-yourself",
+    meta: "Honey Badger Recruiting",
+  },
+  {
+    tag: "DEC",
+    num: "29",
+    title: "What Should You Quit Doing as a Recruiter?",
+    href: "https://dantudor.substack.com/p/what-should-you-quit-doing-as-a-recruiter",
+    meta: "Honey Badger Recruiting",
+  },
+  {
+    tag: "DEC",
+    num: "10",
+    title: "Why YOU Have to Guide Your Prospect",
+    href: "https://dantudor.substack.com/p/why-you-have-to-guide-your-prospect",
+    meta: "Honey Badger Recruiting",
+  },
+  {
+    tag: "DEC",
+    num: "08",
+    title: "This Is How I Get 10x More Emails Done",
+    href: "https://dantudor.substack.com/p/this-is-how-i-get-10x-more-emails",
+    meta: "Honey Badger Recruiting",
+  },
 ];
 
 export function Highlights() {
@@ -13,7 +35,6 @@ export function Highlights() {
       className="relative w-full overflow-hidden"
       style={{ backgroundColor: "#0d1424", fontFamily: "'Inter', 'Arial', sans-serif" }}
     >
-      {/* Background photo */}
       <div
         className="absolute inset-0"
         style={{
@@ -33,7 +54,7 @@ export function Highlights() {
       <div className="relative max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 py-20 sm:py-28">
         <div
           className="bg-white rounded-2xl p-7 sm:p-9"
-          style={{ maxWidth: 480, boxShadow: "0 30px 70px rgba(0,0,0,0.4)" }}
+          style={{ maxWidth: 560, boxShadow: "0 30px 70px rgba(0,0,0,0.4)" }}
         >
           <div className="flex items-start justify-between gap-4 mb-2">
             <h3
@@ -45,13 +66,15 @@ export function Highlights() {
                 fontWeight: 400,
               }}
             >
-              Latest From<br />The Newsletter
+              Honey Badger
+              <br />
+              Recruiting
             </h3>
             <a
               href="https://dantudor.substack.com"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="View all newsletter issues"
+              aria-label="View all Honey Badger issues"
               className="shrink-0 flex items-center justify-center rounded-full transition-transform hover:scale-105"
               style={{ width: 48, height: 48, backgroundColor: "#e07b2a" }}
             >
@@ -61,12 +84,12 @@ export function Highlights() {
             </a>
           </div>
           <p className="text-sm mb-6" style={{ color: "#6b7280", lineHeight: 1.6 }}>
-            Real recruiting tactics, twice a month, from a coach who's done it.
+            Our advanced repository of ferocious and insightful strategies from the America's college recruiting coordinator Dan Tudor and the staff at Tudor Collegiate Strategies, designed to give serious coaches an unfair advantage against their competition.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-5">
+          <div className="grid grid-cols-1 gap-y-5">
             {ISSUES.map((issue) => (
-              <div key={issue.title} className="flex items-start gap-3">
+              <a key={issue.title} href={issue.href} target="_blank" rel="noopener noreferrer" className="flex items-start gap-3">
                 <div
                   className="shrink-0 flex flex-col items-center justify-center rounded-lg"
                   style={{ width: 48, height: 48, backgroundColor: "#111827" }}
@@ -84,30 +107,19 @@ export function Highlights() {
                   </p>
                   <p style={{ fontSize: 12, color: "#8b93a7", marginTop: 2 }}>{issue.meta}</p>
                 </div>
-              </div>
+              </a>
             ))}
           </div>
 
           <a
-            href="https://dantudor.substack.com"
+            href="https://dantudor.substack.com/archive"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-7 mb-5 text-sm font-semibold"
+            className="inline-block mt-7 text-sm font-semibold"
             style={{ color: "#e07b2a" }}
           >
             View all issues →
           </a>
-
-          {/* Newsletter signup CTA */}
-          <SubstackForm
-            formClassName="flex flex-col sm:flex-row gap-2 pt-5"
-            formStyle={{ borderTop: "1px solid #eceef2" }}
-            placeholder="Your email address"
-            inputClassName="flex-1 min-w-0 px-4 py-3 rounded-full text-sm outline-none"
-            inputStyle={{ backgroundColor: "#f3f5f9", border: "1px solid #e4e7ee", color: "#1a2744" }}
-            buttonClassName="px-5 py-3 rounded-full font-bold text-white text-sm transition-opacity hover:opacity-90 whitespace-nowrap"
-            buttonStyle={{ backgroundColor: "#e07b2a" }}
-          />
         </div>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "wouter";
 import { Nav } from "@/components/Nav";
 
 const TEXT_SHADOW = "0 2px 24px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.6)";
@@ -136,19 +137,19 @@ export function Hero() {
 
           {/* CTA buttons */}
           <div className="flex items-center gap-3 sm:gap-4 flex-wrap">
-            <a
-              href="#"
+            <Link
+              href="/total-recruiting-solution"
               className="flex items-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 font-bold text-white text-sm rounded-full transition-opacity hover:opacity-90"
               style={{ backgroundColor: "#e07b2a" }}
             >
-              Why This Works »
-            </a>
-            <a
-              href="#recruiting-websites"
+              Total Recruiting Solution »
+            </Link>
+            <Link
+              href="/contact"
               className="flex items-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 font-bold text-white text-sm rounded-full border-2 border-white transition-all hover:bg-white hover:text-gray-900"
             >
-              Recruiting Sites »
-            </a>
+              Contact Us »
+            </Link>
           </div>
         </div>
       </div>

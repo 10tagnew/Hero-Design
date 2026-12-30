@@ -1,101 +1,79 @@
-import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { PageHero } from "@/components/PageHero";
+import { LINKS } from "@/content/links";
+import { usePageTitle } from "@/hooks/usePageTitle";
 
-const ARTICLES = [
+const POSTS = [
   {
-    category: "Messaging",
-    title: "The 9PM Text That Actually Gets Answered",
-    excerpt: "Timing matters more than wording. Here's when to send, and what to say when a recruit finally writes back.",
-    date: "Aug 12, 2026",
-    readTime: "6 min read",
+    category: "Organization",
+    title: "How to Restart When Your Day Falls Apart",
+    excerpt:
+      "by Mandy Green, Busy Coach. If you have been following me long enough, hopefully I have convinced you to start each day with a plan of attack. Every now and then, you may have a day where things started out well but for whatever reason, you stopped doing what you were supposed to be doing.",
+    date: "August 26, 2025",
+    href: "https://dantudor.com/how-to-restart-when-your-day-falls-apart/",
     image: "/images/hero-bg-1.avif",
-    imagePosition: "center 30%",
   },
   {
-    category: "Strategy",
-    title: "How Top-25 Programs Build Their Board",
-    excerpt: "The recruiting board isn't a spreadsheet. It's the single tool that keeps a whole staff pointed at the same targets.",
-    date: "Jul 29, 2026",
-    readTime: "8 min read",
+    category: "Planning, Time Management",
+    title: "2 Simple Tips to Increase Your Office Productivity (Without Working More)",
+    excerpt:
+      "by Mandy Green, Busy Coach. Hey Coach—Ever get to the end of a long day and wonder, What did I even get done? You were busy. You answered emails, took calls, handled some player stuff, bounced between a few different projects… but it didn’t move the needle.",
+    date: "August 18, 2025",
+    href: "https://dantudor.com/2-simple-tips-to-increase-your-office-productivity-without-working-more/",
     image: "/images/hero-bg-4.avif",
-    imagePosition: "center 30%",
   },
   {
-    category: "Coaching",
-    title: "Turning A Campus Visit Into A Commitment",
-    excerpt: "Most visits fail in the first ten minutes. A walkthrough of what the best staffs do differently.",
-    date: "Jul 15, 2026",
-    readTime: "5 min read",
+    category: "Coaching Life, Time Management",
+    title: "Boost Your Coaching Productivity: Declutter Your Computer Files",
+    excerpt:
+      "by Mandy Green, Busy Coach. At a recent coaches convention, a coach asked me something that hit home: “How can I stop wasting time digging through my cluttered computer?”",
+    date: "July 28, 2025",
+    href: "https://dantudor.com/boost-your-coaching-productivity-declutter-your-computer-files/",
     image: "/images/coaches.png",
-    imagePosition: "center 15%",
   },
   {
-    category: "Recruiting Websites",
-    title: "What Makes A Recruit Actually Read Your Website",
-    excerpt: "It's not the design. It's the first eight seconds. Here's what recruits are actually looking for.",
-    date: "Jul 08, 2026",
-    readTime: "7 min read",
+    category: "Financial Strategy",
+    title: "How Late Is ‘Too Late’ for Coaches to Start a Financial Plan?",
+    excerpt:
+      "In the demanding high-stakes world of college athletics, coaches and Athletic Directors often find themselves laser-focused on the daily grind of recruiting, developing game strategies, and running their team or department. But what about their own personal playbook for financial security as …",
+    date: "July 21, 2025",
+    href: "https://dantudor.com/how-late-is-too-late-for-coaches-to-start-a-financial-plan/",
     image: "/images/hero-bg-6.avif",
-    imagePosition: "center 30%",
   },
   {
-    category: "Messaging",
-    title: "The Parent Call Framework Every Coach Needs",
-    excerpt: "The recruit says yes. The parents decide. A simple structure for the call that actually matters.",
-    date: "Jul 01, 2026",
-    readTime: "6 min read",
+    category: "Coaching Life, Creative Approaches, Psychology",
+    title: "My #1 Commitment Hack For Staying Committed To Big Goals",
+    excerpt:
+      "by Mandy Green, Busy Coach. We all want to accomplish BIG goals and take the consistent actions necessary to achieve them. But even the most disciplined coaches will agree, this is one of the hardest things to actually do.",
+    date: "July 20, 2025",
+    href: "https://dantudor.com/my-1-commitment-hack-for-staying-committed-to-big-goals/",
     image: "/images/hero-bg-3.avif",
-    imagePosition: "center 30%",
-  },
-  {
-    category: "Culture",
-    title: "Building A Culture Recruits Can Feel",
-    excerpt: "Recruits can tell within a day whether a program is what it says it is. Here's how to make sure yours is.",
-    date: "Jun 24, 2026",
-    readTime: "9 min read",
-    image: "/images/hero-bg-2.avif",
-    imagePosition: "center 30%",
   },
 ];
 
 export default function Articles() {
+  usePageTitle("Recruiting Blog | Tudor Collegiate Strategies");
+
   return (
     <div style={{ fontFamily: "'Inter', 'Arial', sans-serif" }}>
-      {/* Page header */}
-      <section className="relative w-full flex flex-col" style={{ backgroundColor: "#000" }}>
-        <Nav />
-        <div className="px-5 sm:px-8 md:px-10 pt-32 pb-12 sm:pt-36 md:pt-44 sm:pb-16">
-          <p
-            className="text-xs sm:text-sm font-bold uppercase tracking-widest mb-4"
-            style={{ color: "#e07b2a", letterSpacing: "0.2em" }}
-          >
-            The Blog
-          </p>
-          <h1
-            className="uppercase"
-            style={{
-              fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-              fontSize: "clamp(48px, 9vw, 120px)",
-              lineHeight: 0.9,
-              color: "#fff",
-              fontWeight: 400,
-              letterSpacing: "0.01em",
-            }}
-          >
-            Articles.
-          </h1>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="The Blog"
+        title="Recruiting"
+        accent="Blog."
+        body="Read recruiting research, training, and strategy articles from Tudor Collegiate Strategies. The full archive lives on dantudor.com."
+        image="/images/hero-bg-2.avif"
+      />
 
-      {/* Article cards */}
       <section className="w-full" style={{ backgroundColor: "#000" }}>
-        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 pb-16 sm:pb-24">
+        <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-10 py-16 sm:py-24">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {ARTICLES.map((article) => (
+            {POSTS.map((article) => (
               <a
                 key={article.title}
-                href="#"
-                className="group relative overflow-hidden rounded-2xl flex flex-col transition-colors hover:bg-[#1a1a1a]"
+                href={article.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative overflow-hidden rounded-2xl flex flex-col"
                 style={{ backgroundColor: "#141414", border: "1px solid rgba(255,255,255,0.06)" }}
               >
                 <div className="relative w-full overflow-hidden" style={{ aspectRatio: "16 / 10" }}>
@@ -103,57 +81,36 @@ export default function Articles() {
                     src={article.image}
                     alt=""
                     aria-hidden="true"
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                    style={{ objectPosition: article.imagePosition }}
+                    className="absolute inset-0 w-full h-full object-cover"
                   />
                 </div>
                 <div className="p-6 sm:p-7 flex flex-col flex-1">
-                  <p
-                    className="mb-3"
-                    style={{
-                      fontSize: 10,
-                      fontWeight: 700,
-                      letterSpacing: "0.14em",
-                      textTransform: "uppercase",
-                      color: "#e07b2a",
-                    }}
-                  >
+                  <p className="mb-3" style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "#e07b2a" }}>
                     {article.category}
                   </p>
-                  <p
-                    className="mb-3"
-                    style={{
-                      fontFamily: "'Bebas Neue', 'Arial Black', sans-serif",
-                      fontSize: 24,
-                      lineHeight: 1.15,
-                      color: "#fff",
-                      fontWeight: 400,
-                      textTransform: "uppercase",
-                    }}
-                  >
+                  <p className="mb-3" style={{ fontFamily: "'Bebas Neue', 'Arial Black', sans-serif", fontSize: 24, lineHeight: 1.15, color: "#fff", fontWeight: 400 }}>
                     {article.title}
                   </p>
                   <p className="text-sm mb-5" style={{ color: "#9aa6bf", lineHeight: 1.6 }}>
                     {article.excerpt}
                   </p>
-                  <div
-                    className="mt-auto flex items-center justify-between pt-4"
-                    style={{ borderTop: "1px solid rgba(255,255,255,0.08)" }}
-                  >
-                    <span className="text-xs" style={{ color: "#6b7a9a" }}>
-                      {article.date} · {article.readTime}
-                    </span>
-                    <span
-                      className="text-sm font-semibold transition-transform group-hover:translate-x-0.5"
-                      style={{ color: "#e07b2a" }}
-                    >
-                      Read →
-                    </span>
+                  <div className="mt-auto flex items-center justify-between pt-4" style={{ borderTop: "1px solid rgba(255,255,255,0.08)" }}>
+                    <span className="text-xs" style={{ color: "#6b7a9a" }}>{article.date}</span>
+                    <span className="text-sm font-semibold" style={{ color: "#e07b2a" }}>Continue Reading →</span>
                   </div>
                 </div>
               </a>
             ))}
           </div>
+          <a
+            href={LINKS.blog}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex mt-10 px-7 py-4 rounded-full font-bold text-white text-sm"
+            style={{ backgroundColor: "#e07b2a" }}
+          >
+            Open the full recruiting blog »
+          </a>
         </div>
       </section>
 
